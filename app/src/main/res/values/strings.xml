@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">SaveSmart</string>
+    <string name="Logo">logo</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign up</string>
+
+    <string name="email_phone">Email/Phone</string>
+    <string name="password">Password</string>
+
+    <string name="forgot_password">Forgot password?</string>
+
+    <string name="login_button">Login</string>
+
+    <string name="or_continue_with">Or continue with</string>
+
+    <string name="terms_privacy">
+        By continuing, you agree to SaveSmart’s Terms &amp; Privacy Policy
+    </string>
+
+    <string name="logo_desc">logo</string>
+    <string name="google_logo_desc">google logo</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="App_name">SaveSmart</string>
+    <string name="profile_desc">profile</string>
+    <string name="notifications_desc">notifications</string>
+
+    <string name="total_balance">Total Balance</string>
+    <string name="income_this_month">Income this month</string>
+    <string name="expense_this_month">Expense this month</string>
+
+
+    <string name="add_expense">Add expense</string>
+    <string name="add_income">Add income</string>
+    <string name="add_goal">Add goal</string>
+    <string name="my_goals">My goals</string>
+
+    <string name="reports">Reports</string>
+    <string name="recent_transactions">Recent Transactions</string>
+
+    <string name="txn_icon_desc">transaction icon</string>
+
+    <string name="home_desc">Home</string>
+    <string name="add_desc">Add</string>
+    <string name="stats_desc">Stats</string>
+    <string name="settings_desc">Settings</string>
+    <string name="report1_desc">Expense by category</string>
+    <string name="report2_desc">Monthly spend</string>
+    <string name="report3_desc">Balance trend</string>
+
+
+</resources>
